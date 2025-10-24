@@ -1,0 +1,527 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+.navbar{
+    background-color: #583150;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 10px 50px;
+}
+.logo{
+    align-items: center;
+    display: flex;
+    gap: 0px;
+}
+.logo img{
+    width: 130px;
+    height:130px;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+.navbar ul li a{
+ text-decoration: none;
+  color: white;
+  font-weight: 400;
+  transition: color 0.3s ease;
+  font-size: 20px;
+}
+/* Right section: Search + User icon */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Search box styling */
+.search-box {
+    background-color: #d3d3d3;
+    padding: 18px 15px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 25px;
+    font-weight: 900;
+    color: #333;
+    width:330px;
+}
+
+.search-box i {
+    color: #555;
+    margin-left: 10px;
+    font-size: 22px;
+}
+
+/* User icon */
+.user-icon {
+    font-size: 20px;
+    cursor: pointer;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.schedule-section {
+  background-color: #e9d8ea; /* light lavender background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.schedule-box {
+  background: #fff;
+ 
+  width: 85%;
+  max-width: 1500px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  position: relative;
+  height: 800px;
+}
+
+.schedule-box .back {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  text-decoration: none;
+  color: #000;
+  font-size: 19px;
+}
+
+.schedule-box h2 {
+  margin-top: 28px;
+  font-size: 35px;
+  font-weight: 500;
+  color: #000;
+}
+
+.schedule-box p {
+  font-size: 22px;
+ color: #000;
+  margin-top: 25px;
+}
+
+.schedule-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 40px;
+ align-items: end; 
+  text-align: center;
+}
+
+.col-head {
+  font-size: 24px;
+  font-weight: 450;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #aaa;
+
+}
+
+.col-head-1  {
+  font-size: 24px;
+  font-weight: 450;
+  padding-bottom: 8px;
+  position: relative;
+  margin-top: 0;
+}
+.col-head-1 hr{
+width: 75%;
+margin-left: 40px;
+margin-top: 15px;
+}
+
+.schedule-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 25px;
+  text-align: left;
+}
+
+.col {
+  padding: 5px 35px;
+}
+
+.col p {
+  font-size: 21px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.btn {
+  background-color: #888af8;
+  color: white;
+  border: none;
+  padding: 19px 26px;
+  border-radius: 6px;
+  font-size: 23px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+/* ===== FOOTER SECTION ===== */
+.footer {
+  background-color: #583150;
+  color: white;
+  padding: 60px 100px 20px 100px;
+  font-family: 'Roboto', sans-serif;
+
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-column h3 {
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 21px;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+.footer-column.contact p {
+  font-size: 21px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.footer-column.contact i {
+  margin-right: 8px;
+  color: #fff;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 25px;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #f8a6d1;
+}
+
+.footer hr {
+  border: none;
+  border-top: 1px solid #c1a3b7;
+  margin: 40px 0 20px 0;
+}
+
+/* ===== FOOTER BOTTOM ROW ===== */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom .copyright {
+  font-size: 21px;
+  color: #ddd;
+  margin-left: 100px;
+}
+
+.footer-bottom .footer-social {
+  display: flex;
+  gap: 20px;
+  margin-right: 130px;
+}
+
+.footer-bottom .footer-social a {
+  color: #ffffff;
+  font-size: 25px;
+  transition: color 0.3s ease, transform 0.3s ease;
+  
+}
+  /* Right side: Availability */
+    .availability-section {
+      flex: 1;
+    }
+
+    .availability-section h3 {
+      font-size: 23px;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .time-grid button {
+      padding: 2px;
+      font-size: 17px;
+      border: 1px solid #131212;
+      
+      background-color: #fff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .time-grid button:hover {
+      background-color: #888af8;
+      color: #fff;
+      border-color: #888af8;
+    }
+
+        .calendar-section {
+      flex: 1;
+      text-align: center;
+    }
+
+    .calendar-section input[type="date"] {
+      width: 100%;
+      padding: 15px;
+      font-size: 18px;
+      border: 5px solid #630975;
+     
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+
+    .calendar-section input[type="date"]:focus {
+      border-color: #888af8;
+    }
+
+    /* ============================= */
+/* MEDIA QUERIES FOR RESPONSIVENESS */
+/* ============================= */
+
+/* -------- TABLETS (max-width: 992px) -------- */
+@media (max-width: 992px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 15px 30px;
+  }
+
+  .navbar ul {
+    gap: 25px;
+  }
+
+  .search-box input {
+    width: 200px;
+    font-size: 18px;
+  }
+
+  .schedule-section {
+    padding: 40px 15px;
+  }
+
+  .schedule-box {
+    width: 95%;
+    padding: 30px;
+    height: auto;
+  }
+
+  .schedule-header {
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .schedule-body {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .availability-section h3 {
+    font-size: 21px;
+  }
+
+  .time-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .col p {
+    font-size: 19px;
+  }
+
+  .btn {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .footer {
+    padding: 40px 40px 20px 40px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .footer-bottom .copyright,
+  .footer-bottom .footer-social {
+    margin: 0;
+  }
+}
+
+/* -------- MOBILE DEVICES (max-width: 600px) -------- */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .logo img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .search-box {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .search-box input {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .schedule-box {
+    padding: 20px;
+    height: auto;
+  }
+
+  .schedule-box h2 {
+    font-size: 26px;
+  }
+
+  .schedule-box p {
+    font-size: 18px;
+  }
+
+  .schedule-header {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .col-head,
+  .col-head-1 {
+    font-size: 20px;
+  }
+
+  .schedule-body {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .availability-section h3 {
+    font-size: 19px;
+  }
+
+  .time-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .time-grid button {
+    font-size: 15px;
+    padding: 5px;
+  }
+
+  .col p {
+    font-size: 17px;
+  }
+
+  .btn {
+    width: 100%;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  .footer {
+    padding: 30px 20px;
+  }
+
+  .footer-column h3 {
+    font-size: 20px;
+  }
+
+  .footer-column ul li a {
+    font-size: 18px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-bottom .footer-social a {
+    font-size: 22px;
+  }
+}
